@@ -1,2 +1,8 @@
-# Hotel-Management-System
-This is a simple console-based Hotel Management System written in C++ that allows users to manage room bookings, guest details, check-in/check-out, billing, and generate reports efficiently.
+# car rental system
+
+A Car Rental System is used by rental agencies to manage vehicle bookings and customer records. Traditionally, this process was manual, which led to errors and inefficiency.
+This project uses programming (like C++, Java, Python, or Web technologies) to:
+Store car details
+Handle bookings
+Manage customer data
+Generate billing
